@@ -414,7 +414,6 @@ The self-attributed portion includes the player's own damage and the value of ef
 - the player's own self buffs;
 - the player's own debuffs or amplifications on the boss;
 - Atropine Potion and similar self-applied offensive effects;
-- Dark Grenade, boss-side damage multipliers, and similar target debuffs are counted as the attacker’s own self damage in nDPS; other target debuffs only affect rDPS when the attribution model credits their value to another player.
 
 nDPS only removes contribution shares credited to other providers. If another player supplied a buff, debuff, synergy, or damage-increasing stat that the model credits to them, that portion leaves the receiver's nDPS and becomes part of the provider's rDPS credit.
 
